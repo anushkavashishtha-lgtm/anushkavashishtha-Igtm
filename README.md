@@ -10,7 +10,7 @@ I am a business-focused Data Analyst passionate about uncovering financial insig
 - **The Problem:** High-value Fiber Optic users were churning at an alarming rate.
 - **The Discovery:** Identified "Electronic Check" payments as a high-friction point causing a 3x higher churn rate.
 - **The Solution:** Built a Python/SQL pipeline to extract a "High-Risk" lead list for proactive retention.
-- [👉 View the full project here](https://github.com/anushkavashishtha-Igtm/Telecom-Revenue-Audit)
+- [👉 View the full project here](https://github.com/anushkavashishtha-lgtm/Telecom-Revenue-Audit)
 
 ---
 
